@@ -105,6 +105,8 @@ Production build: `npm run build` in `frontend/`; the backend runs under Gunicor
 - `package.json` still lists dependencies that the current code does not import (`openai`, `@react-three/fiber`, `@react-three/drei`).
 - The backend rate limiter is in memory and per process, so with several Gunicorn workers the effective limit is approximate.
 
+> **About this repository.** This is a public snapshot of a project I develop privately. It was published with credentials, account identifiers and private data removed, so its history starts at publication.
+
 ## Author
 
 Built by Efraim Hernandez · https://efraprojects.com
